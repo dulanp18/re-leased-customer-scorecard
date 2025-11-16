@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 13% 98%;
+  --foreground: 220 13% 9%;
+  --muted: 220 13% 96%;
+  --muted-foreground: 220 9% 46%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 220 13% 9%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 13% 9%;
+  --border: 220 13% 91%;
+  --input: 220 13% 91%;
+  --primary: 214 90% 54%;
+  --primary-foreground: 211 100% 99%;
+  --secondary: 220 13% 96%;
+  --secondary-foreground: 220 13% 9%;
+  --accent: 220 13% 96%;
+  --accent-foreground: 220 13% 9%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 60 9% 98%;
+  --ring: 220 13% 9%;
+  --radius: 0.5rem;
+  
+  /* Custom colors for assessment */
+  --blue-50: 214 100% 97%;
+  --blue-100: 214 95% 93%;
+  --blue-500: 214 90% 54%;
+  --blue-600: 214 85% 47%;
+  --gray-50: 220 13% 98%;
+  --gray-100: 220 13% 96%;
+  --gray-200: 220 13% 91%;
+  --gray-300: 220 9% 82%;
+  --gray-600: 220 9% 46%;
+  --gray-700: 220 13% 32%;
+  --gray-900: 220 13% 9%;
+}
+
+.dark {
+  --background: 240 10% 4%;
+  --foreground: 0 0% 98%;
+  --muted: 240 4% 16%;
+  --muted-foreground: 240 5% 65%;
+  --popover: 240 10% 4%;
+  --popover-foreground: 0 0% 98%;
+  --card: 240 10% 4%;
+  --card-foreground: 0 0% 98%;
+  --border: 240 4% 16%;
+  --input: 240 4% 16%;
+  --primary: 214 90% 54%;
+  --primary-foreground: 211 100% 99%;
+  --secondary: 240 4% 16%;
+  --secondary-foreground: 0 0% 98%;
+  --accent: 240 4% 16%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 63% 31%;
+  --destructive-foreground: 0 0% 98%;
+  --ring: 240 5% 84%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  .animate-slide-in {
+    animation: slideIn 0.3s ease-out;
+  }
+  
+  .radio-option {
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .radio-option:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+}
+
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(10px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+@keyframes slideIn {
+  from { 
+    transform: translateX(-10px); 
+    opacity: 0; 
+  }
+  to { 
+    transform: translateX(0); 
+    opacity: 1; 
+  }
+}
+
+/* HubSpot Form Styling */
+.hubspot-form-wrapper {
+  width: 100%;
+}
+
+/* Form container */
+.hubspot-form-wrapper .hbspt-form {
+  font-family: 'Inter', sans-serif !important;
+}
+
+/* Form fields */
+.hubspot-form-wrapper .hs-form-field {
+  margin-bottom: 1rem !important;
+}
+
+.hubspot-form-wrapper .hs-form-field > label {
+  display: block !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  color: #374151 !important;
+  margin-bottom: 0.5rem !important;
+}
+
+/* Input fields */
+.hubspot-form-wrapper .hs-input,
+.hubspot-form-wrapper .hs-input[type="text"],
+.hubspot-form-wrapper .hs-input[type="email"],
+.hubspot-form-wrapper .hs-input[type="tel"],
+.hubspot-form-wrapper select {
+  width: 100% !important;
+  padding: 0.75rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 0.5rem !important;
+  font-size: 0.875rem !important;
+  font-family: 'Inter', sans-serif !important;
+  background-color: white !important;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out !important;
+}
+
+.hubspot-form-wrapper .hs-input:focus,
+.hubspot-form-wrapper select:focus {
+  outline: none !important;
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* Submit button */
+.hubspot-form-wrapper .hs-submit .hs-button {
+  width: 100% !important;
+  background-color: #000000 !important;
+  color: white !important;
+  border: none !important;
+  padding: 0.75rem 1.5rem !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  border-radius: 0.5rem !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s ease-in-out !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+.hubspot-form-wrapper .hs-submit .hs-button:hover {
+  background-color: #1f2937 !important;
+}
+
+/* Error messages */
+.hubspot-form-wrapper .hs-error-msgs {
+  margin-top: 0.5rem !important;
+}
+
+.hubspot-form-wrapper .hs-error-msg {
+  color: #ef4444 !important;
+  font-size: 0.75rem !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+/* Required field indicators */
+.hubspot-form-wrapper .hs-form-required {
+  color: #ef4444 !important;
+}
+
+/* Remove default HubSpot styling */
+.hubspot-form-wrapper .hbspt-form .hs-form .hs-form-field {
+  margin-bottom: 1rem !important;
+}
+
+.hubspot-form-wrapper .hbspt-form .hs-form .hs-fieldtype-text,
+.hubspot-form-wrapper .hbspt-form .hs-form .hs-fieldtype-email,
+.hubspot-form-wrapper .hbspt-form .hs-form .hs-fieldtype-select {
+  margin-bottom: 1rem !important;
+}
+
+/* Hide HubSpot branding */
+.hubspot-form-wrapper .hs-richtext {
+  display: none !important;
+}
+
+/* Legal text styling */
+.hubspot-form-wrapper .legal-consent-container {
+  margin-top: 1rem !important;
+  font-size: 0.75rem !important;
+  color: #6b7280 !important;
+}
+
+.hubspot-form-wrapper .legal-consent-container label {
+  font-size: 0.75rem !important;
+  color: #6b7280 !important;
+  font-weight: normal !important;
+}

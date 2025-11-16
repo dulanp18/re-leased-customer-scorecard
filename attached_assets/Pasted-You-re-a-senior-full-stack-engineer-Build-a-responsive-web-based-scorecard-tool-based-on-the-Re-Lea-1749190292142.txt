@@ -1,0 +1,288 @@
+You're a senior full-stack engineer. Build a responsive web-based scorecard tool based on the Re-Leased Playbook: "Pillars of a Successful Real Estate Business."
+
+---
+
+### ✳️ What to Build:
+
+- A multi-step assessment form (6 sections) for real estate professionals.
+- Each section contains 5 multiple-choice questions (total 30 questions).
+- Each question has 5 options scored from 0 to 4.
+- After submission, calculate:
+  - Individual pillar scores (0–100)
+  - An overall average score (0–100)
+  - A performance tier based on overall score
+- Show:
+  - Overall performance level
+  - Section-by-section scores with color-coded bars
+  - Tailored recommendations for the 2 lowest-scoring pillars
+
+---
+
+### 📐 Performance Levels:
+
+| Score | Label         |
+|-------|---------------|
+| 0–49  | Foundational  |
+| 50–69 | Developing    |
+| 70–84 | Proficient    |
+| 85–100| Leading       |
+
+---
+
+### 📄 Question Structure
+
+**Each question has 5 multiple-choice answers:**
+- a) → score: 0
+- b) → score: 1
+- c) → score: 2
+- d) → score: 3
+- e) → score: 4
+
+---
+
+### 🧱 Section 1: Lease Management
+
+1. How do you track critical lease dates (renewals, rent reviews, expirations)?
+   - a) Paper or spreadsheets
+   - b) Calendar reminders
+   - c) Manual entry in a software
+   - d) Software with notifications
+   - e) Software + AI reminders
+
+2. Can you view all key clauses across all leases in one place?
+   - a) Not possible
+   - b) Manually by document
+   - c) Some clauses available
+   - d) Fully visible in platform
+   - e) AI-extracted and searchable
+
+3. How is your lease data updated and maintained?
+   - a) Manually, ad hoc
+   - b) Semi-regularly
+   - c) By team with no audit trail
+   - d) Systemized process
+   - e) AI-assisted updates & logs
+
+4. Do you have a custom tenancy schedule by lease?
+   - a) No
+   - b) Partial
+   - c) Yes, static
+   - d) Yes, with future term visibility
+   - e) Fully custom + alerts
+
+5. How is lease-related tenant communication managed?
+   - a) Emails, no tracking
+   - b) Central inbox
+   - c) CRM-style tools
+   - d) Fully integrated in PMS
+   - e) Integrated + AI summarization
+
+---
+
+### 🏗 Section 2: Property Operations
+
+1. How do you manage property maintenance?
+   - a) Ad hoc/manual
+   - b) Shared spreadsheet
+   - c) Task-based tool
+   - d) Workflow tool with automation
+   - e) Smart automation & scheduling
+
+2. How are quotes and work orders handled?
+   - a) Email only
+   - b) Template-based docs
+   - c) Manually in PMS
+   - d) Auto-issued from software
+   - e) Auto-routed with vendor feedback
+
+3. Can your team access property details and events remotely?
+   - a) No
+   - b) Limited remote access
+   - c) Cloud storage only
+   - d) Full remote visibility
+   - e) Cloud + mobile optimized
+
+4. Do you track operational bottlenecks?
+   - a) No
+   - b) Informally
+   - c) Periodic team review
+   - d) Dashboards or KPIs
+   - e) Real-time metrics
+
+5. How do you log and track tenant requests?
+   - a) Manually via email
+   - b) Spreadsheet logging
+   - c) Helpdesk tool
+   - d) Logged in PMS
+   - e) Self-serve tenant portal + automation
+
+---
+
+### 💰 Section 3: Financial Operations
+
+1. How do you invoice tenants?
+   - a) Manually, one by one
+   - b) Templates used
+   - c) Batch invoicing
+   - d) Auto-generated from events
+   - e) Multi-channel automated + rules
+
+2. How do you manage arrears?
+   - a) Reactively
+   - b) Monthly reports
+   - c) PMS dashboard
+   - d) Real-time alerts
+   - e) Proactive + AI-prediction
+
+3. Is your accounting platform integrated with property software?
+   - a) No
+   - b) Manual sync
+   - c) Periodic exports
+   - d) Two-way integration
+   - e) Real-time sync + reporting
+
+4. How are budgets and on-charges handled?
+   - a) Manually in Excel
+   - b) Internal spreadsheet tools
+   - c) PMS budgeting tool
+   - d) Auto allocation + tracking
+   - e) Fully automated + tenant visible
+
+5. How do you record expenses?
+   - a) Manual entry
+   - b) Scan and type
+   - c) Upload to PMS
+   - d) OCR scanning
+   - e) AI-powered line-item extraction
+
+---
+
+### 🛡 Section 4: Compliance & Governance
+
+1. How do you manage compliance documents per property?
+   - a) Hard copies or local files
+   - b) Cloud folder
+   - c) Centralised drive
+   - d) PMS-based document hub
+   - e) PMS with smart tagging + reminders
+
+2. Are compliance deadlines visible in one place?
+   - a) No
+   - b) Per team
+   - c) Spreadsheets
+   - d) Portfolio dashboard
+   - e) Compliance calendar with automation
+
+3. Is there an approval/audit trail for governance?
+   - a) None
+   - b) Email approvals
+   - c) Logs in separate system
+   - d) Central system-based
+   - e) System + role-based permissions
+
+4. How do you monitor property compliance (EPC, insurance, etc.)?
+   - a) Not tracked
+   - b) Manual checks
+   - c) PMS reminders
+   - d) Compliance dashboard
+   - e) AI-audited compliance alerts
+
+5. How secure is your property data?
+   - a) Local storage
+   - b) Basic cloud
+   - c) Cloud + MFA
+   - d) Enterprise-level security
+   - e) Security + privacy compliance alerts
+
+---
+
+### 🤝 Section 5: Stakeholder Relations
+
+1. How do you communicate with tenants?
+   - a) Email + phone
+   - b) Group inbox
+   - c) PMS integrated comms
+   - d) Comms hub with history
+   - e) Comms + AI summaries
+
+2. Do tenants have a self-serve portal?
+   - a) No
+   - b) Partial info only
+   - c) View-only
+   - d) Fully functional portal
+   - e) Portal + smart interaction/chat
+
+3. How do you update landlords/investors?
+   - a) Ad hoc
+   - b) Monthly report
+   - c) Manual dashboard
+   - d) Live access via portal
+   - e) Data-driven with alerts
+
+4. Do you collect stakeholder feedback?
+   - a) Never
+   - b) Rarely
+   - c) Occasionally
+   - d) Regular surveys
+   - e) Integrated NPS & sentiment tracking
+
+5. How do you support employee training?
+   - a) None
+   - b) Ad hoc guides
+   - c) Basic LMS
+   - d) Structured onboarding
+   - e) Ongoing training + real-time help
+
+---
+
+### ⚙ Section 6: Business Foundations
+
+1. Are you using a cloud-first property management system?
+   - a) No
+   - b) On-prem only
+   - c) Partially cloud
+   - d) Fully cloud
+   - e) Cloud + mobile-first
+
+2. Do your tools integrate (accounting, comms, CRM)?
+   - a) No
+   - b) Manually
+   - c) One-way sync
+   - d) Two-way sync
+   - e) Seamless, real-time integration
+
+3. Is your team using AI-powered tools today?
+   - a) Not at all
+   - b) Exploring tools
+   - c) Some workflows
+   - d) Many workflows
+   - e) AI is embedded in daily work
+
+4. Is there a single source of truth for property data?
+   - a) No
+   - b) Several systems
+   - c) One main system
+   - d) Unified view
+   - e) Unified + role-based access
+
+5. Can your business scale without hiring immediately?
+   - a) No
+   - b) Manual hiring needed
+   - c) Scaling is slow
+   - d) Partially scalable
+   - e) Processes + tech enable scale
+
+---
+
+### 💻 Technical Requirements
+
+- React with TailwindCSS (or another modern UI)
+- Use context or Redux to store answers across sections
+- Final summary page with scores and radar chart or bar chart
+- PDF report generation using jsPDF or html2pdf
+- Host MVP on Vercel or Netlify
+- Optional: Firebase for user login and saving results
+
+---
+
+Let me know when you’re ready to receive the JSON version of all the questions and scoring for dynamic rendering.

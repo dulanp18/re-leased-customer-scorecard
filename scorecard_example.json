@@ -1,0 +1,84 @@
+{
+  "overallScore": 67,
+  "performanceTier": "Developing",
+  "completionDate": "2025-07-02T08:45:32.147Z",
+  "sectionBreakdown": [
+    {
+      "section": "Lease Management",
+      "score": 75,
+      "tier": "Proficient",
+      "topRecommendations": [
+        "Implement automated lease date tracking system",
+        "Centralize lease clause visibility and management",
+        "Establish systematic lease data maintenance processes"
+      ]
+    },
+    {
+      "section": "Property Operations",
+      "score": 82,
+      "tier": "Proficient",
+      "topRecommendations": [
+        "Deploy workflow automation for maintenance management",
+        "Implement cloud-based remote access solutions",
+        "Create standardized operational procedures"
+      ]
+    },
+    {
+      "section": "Technology & Systems",
+      "score": 45,
+      "tier": "Foundational",
+      "topRecommendations": [
+        "Upgrade to integrated property management system",
+        "Implement mobile-first technology solutions",
+        "Establish data backup and security protocols"
+      ]
+    },
+    {
+      "section": "Financial Operations",
+      "score": 58,
+      "tier": "Developing",
+      "topRecommendations": [
+        "Automate invoicing and payment processing",
+        "Implement real-time financial dashboards",
+        "Establish comprehensive expense tracking"
+      ]
+    },
+    {
+      "section": "Communication & Reporting",
+      "score": 71,
+      "tier": "Proficient",
+      "topRecommendations": [
+        "Deploy automated reporting systems",
+        "Implement stakeholder communication portals",
+        "Create standardized communication templates"
+      ]
+    },
+    {
+      "section": "Training & Development",
+      "score": 52,
+      "tier": "Developing",
+      "topRecommendations": [
+        "Establish structured onboarding programs",
+        "Implement ongoing training systems",
+        "Create knowledge management resources"
+      ]
+    }
+  ],
+  "priorityAreas": [
+    {
+      "section": "Technology & Systems",
+      "score": 45,
+      "tier": "Foundational"
+    },
+    {
+      "section": "Training & Development",
+      "score": 52,
+      "tier": "Developing"
+    },
+    {
+      "section": "Financial Operations",
+      "score": 58,
+      "tier": "Developing"
+    }
+  ]
+}
