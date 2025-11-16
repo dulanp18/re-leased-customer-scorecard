@@ -1,6 +1,6 @@
-# Re-Leased Scorecard Assessment
+# Re-Leased Customer Scorecard Assessment
 
-A comprehensive web-based scorecard application designed for real estate professionals to evaluate their business operations across 6 critical pillars. This tool provides personalized performance insights, actionable recommendations, and professional PDF reports.
+A comprehensive web-based scorecard application designed exclusively for existing Re-Leased customers to evaluate their business operations across 6 critical pillars. This tool provides personalized performance insights with Re-Leased-specific branding and Credia AI integration mentions.
 
 ![Re-Leased Scorecard](https://img.shields.io/badge/Assessment-Re--Leased-blue)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)
@@ -12,23 +12,26 @@ A comprehensive web-based scorecard application designed for real estate profess
 
 ## 🎯 Overview
 
-The Re-Leased Scorecard Assessment helps property management businesses identify strengths and opportunities for improvement through a structured 30-question evaluation. Users receive:
+The Re-Leased Customer Scorecard Assessment helps existing Re-Leased customers identify strengths and opportunities for improvement through a streamlined evaluation. The assessment features:
 
-- **Performance Scores** across 6 key business areas
-- **Performance Tier Classification** (Foundational → Developing → Proficient → Leading)
-- **Personalized Recommendations** tailored to their lowest-scoring areas
-- **Professional PDF Reports** with visual scorecard results
-- **Lead Capture Integration** via HubSpot forms
+- **28 Visible Questions** across 6 key business areas
+- **2 Auto-Populated Questions** (cloud-based PMS and data security) automatically scored at maximum for Re-Leased customers
+- **Performance Scores** with tier classification (Foundational → Developing → Proficient → Leading)
+- **Form-Gated Detailed Results** - Overall score shown immediately, section breakdown unlocked after HubSpot form submission
+- **Re-Leased Branding** throughout the application with Credia AI tool mentions
 
 ---
 
 ## ✨ Key Features
 
-### 📊 Comprehensive Assessment
-- **30 Questions** across 6 critical business pillars
+### 📊 Comprehensive Assessment for Re-Leased Customers
+- **28 Visible Questions** across 6 critical business pillars
+- **2 Auto-Populated Hidden Questions** - Cloud-based PMS (Q1.1) and Data Security (Q5.5) automatically scored at 4
 - **Conditional Logic** - Advanced questions unlock based on performance
 - **Multi-step Form** with intuitive section-based navigation
 - **Progress Tracking** with visual indicators
+- **Re-Leased Branding** - All references to "PMS" replaced with "Re-Leased"
+- **Credia AI Integration** - Mentioned in questions Q1.3, Q3.1, Q3.2, Q4.5
 
 ### 🎯 Six Assessment Pillars
 
@@ -49,17 +52,17 @@ The Re-Leased Scorecard Assessment helps property management businesses identify
   - 🔵 **Proficient** (70-84): Strong systems and processes
   - 🟢 **Leading** (85-100): Industry-leading practices
 
-### 📄 PDF Report Generation
-- **Visual Screenshot Export** - Captures the exact results display
-- **Single-Page Format** - Complete assessment on one professional page
-- **Branded Design** - Matches app's visual identity (#FFFDF3 background)
-- **Automated Generation** - Creates after HubSpot form submission
+### 📊 Form-Gated Results Experience
+- **Immediate Overall Score** - Users see their total performance score right away
+- **HubSpot Form Gate** - Users must submit contact information to unlock detailed results
+- **Unlocked Section Breakdown** - Complete performance analysis across all 6 pillars after form submission
+- **No Recommendations Section** - Streamlined results focused on section performance scores
 
 ### 🔗 HubSpot Integration
-- **Lead Capture** - Collects user information upon assessment completion
-- **Hidden Fields** - Automatically populates with assessment data
-- **Section Performance** - Sends tier classification for each pillar
-- **Business Context** - Includes tenancy count and team size
+- **Lead Capture** - Collects user information before revealing detailed section performance
+- **Hidden Fields** - Automatically populates with complete scorecard data
+- **Section Performance Tiers** - Sends tier classification (Foundational/Developing/Proficient/Leading) for each pillar
+- **Category Fields** - Auto-populates business_foundations_category, lease_management_category, property_operations_category, financial_operations_category, compliance_governance_category, stakeholder_relations_category
 
 ---
 
@@ -84,8 +87,6 @@ The Re-Leased Scorecard Assessment helps property management businesses identify
 - **Express Session** - Session management with PostgreSQL store
 
 ### Key Libraries
-- **html2canvas** - Client-side screenshot generation
-- **jsPDF** - PDF creation from canvas
 - **Zod** - Schema validation
 - **Framer Motion** - Smooth animations
 - **Lucide React** - Beautiful icon set
@@ -103,8 +104,8 @@ The Re-Leased Scorecard Assessment helps property management businesses identify
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/dulanp18/re-leased-scorecard-prospect.git
-   cd re-leased-scorecard-prospect
+   git clone https://github.com/dulanp18/re-leased-customer-scorecard.git
+   cd re-leased-customer-scorecard
    ```
 
 2. **Install dependencies**
@@ -158,7 +159,7 @@ Each section's score is calculated as:
 Section Score = (Total Points Earned / Maximum Possible Points) × 100
 ```
 
-- Each section contains 5 scored questions
+- Each section contains 5 scored questions (including any auto-populated questions)
 - Maximum points per question = 4
 - Maximum points per section = 20
 - Result is normalized to 0-100 scale
@@ -171,17 +172,18 @@ Overall Score = Average of all 6 section scores (rounded)
 
 Each section contributes equally (16.67%) to the final score.
 
-### Special Features
+### Special Features for Existing Re-Leased Customers
 
+- **Auto-Populated Questions**: Q1.1 (cloud-based PMS) and Q5.5 (data security) automatically initialized with score of 4 for Re-Leased customers
 - **Conditional Questions**: Some questions only appear if previous answers score above a threshold
-- **Data Collection Questions**: Numeric inputs (tenancy count, team size) don't affect scores but provide context
+- **Hidden Questions**: The 2 auto-populated questions are hidden from the UI but included in scoring calculations
 
 ---
 
 ## 📁 Project Structure
 
 ```
-re-leased-scorecard-prospect/
+re-leased-customer-scorecard/
 ├── client/                        # Frontend React application
 │   ├── public/
 │   │   └── images/               # Welcome page screenshots and assets
@@ -267,9 +269,15 @@ Edit `client/src/lib/assessmentData.ts` to:
 Update the form ID in `client/src/components/ResultsDashboard.tsx`:
 
 ```typescript
-formId: "YOUR-HUBSPOT-FORM-ID"
-portalId: "YOUR-PORTAL-ID"
+formId: "83c78e2c-55f2-460b-b4d1-7811f984484b"  // Current customer scorecard form
+portalId: "2560844"
+region: "na1"
 ```
+
+The form automatically populates hidden fields with:
+- Complete scorecard summary with all questions and answers
+- Performance tier for each of the 6 sections (business_foundations_category, lease_management_category, etc.)
+- Overall score and performance tier
 
 ---
 
